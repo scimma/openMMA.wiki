@@ -6,7 +6,7 @@ In addition to members of the forum, the forum moderator works with major facili
 
 The agenda is set (bi-)weekly by the forum moderator who emails the list a week in advance of the meeting. Members (including liaisons) can message or email the forum moderator to request to be added to the agenda. If an agenda is not full, the forum moderator can solicit other presentations/updates.
 
-Membership is open, and anyone can join through a signup on scimma.org.
+Membership is open, and (soon) anyone can join through a signup on scimma.org.
 
-Members will be auto-enrolled in a mailing list that supports announcements and discussions
-Members are auto enrolled in the scimma/hemer MMA framework for Multi messenger astronomy,
+Members will be auto-enrolled in a mailing list, [openmma@lists.illinois.edu](mailto:openmma@lists.illinois.edu), that supports announcements and discussions
+(soon) Members are auto enrolled in the scimma/hermes MMA framework for Multi messenger astronomy
