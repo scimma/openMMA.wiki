@@ -1,14 +1,17 @@
 # Welcome to the openMMA wiki!
 
-OpenMMA is a community forum to facilitate the exchange of information related to multi-messenger astrophysics (MMA). This forum has no requirements for participation -- anyone interested can join. This open forum started in April 2024. It replaces and broadens the scope of the OpenLVEM forum created and supported by the LIGO-Virgo-KAGRA Collaboration. Over the next few months, a scientific organizing group will be assembled to lead and coordinate activities across the forum. The forum is hosted by https://scimma.org/. 
+OpenMMA is a community forum to facilitate the exchange of information related to multi-messenger astrophysics (MMA). This forum has no requirements for participation -- anyone interested can join. It replaces and broadens the scope of the OpenLVEM forum created and supported by the LIGO-Virgo-KAGRA Collaboration. The OpenMMA forum is hosted by https://scimma.org/. 
 
-Topics include latest scientific results, the status of the ongoing and upcoming observatories and experiments (including the LIGO-VIRGO-Kagra (LVK) Gravitational Wave network, IceCube, SNEWS, AMON, ground-based observatories, spacecraft etc), the infrastructure to connect these facilities, and any other issues pertinent to the detection and characterization of MMA sources. The LIGO-Virgo-KAGRA Collaboration will use this forum to communicate and interact with the community from this time forward. 
+## Scientific Organizing Committee
+
+During April and May 2024, a scientific organizing committee will be assembled to lead and coordinate activities of the forum.  
+
+The scientific organizing committee will also schedule [teleconferences](#Telecons) and [in-person meetings](#townhall-meetings) to foster communication between physicists and astronomers interested in multi-messenger astrophysics. Topics to be covered will include updates on the latest scientific results, status reports from observatories and experiments, the infrastructure to connect these facilities, and any other topics of interest to the forum's members. The LIGO-Virgo-KAGRA Collaboration will use the OpenMMA forum to communicate and interact with the community starting in April 2024. 
 
 ## Get started
 
 Soon, enrollment in the OpenMMA Forum will be available on scimma.org. Members will be subscribed to the forum mailing list, [openmma@lists.illinois.edu](mailto:openmma@lists.illinois.edu) where information and announcements relevant to MMA can be conveniently shared.
 
-The OpenMMA Forum will also organize occasional [teleconferences](#Telecons) and [in-person meetings](#townhall-meetings) to foster communication between physicists and astronomers interested in multi-messenger observations. 
 
 ## LIGO-Virgo-KAGRA documentation and resources
 * [Observing Run Plans](https://observing.docs.ligo.org/plan/)
