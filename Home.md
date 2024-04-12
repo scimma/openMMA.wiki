@@ -10,7 +10,7 @@ The scientific organizing committee will also schedule [teleconferences](#Teleco
 
 ## Get started
 
-Soon, enrollment in the OpenMMA Forum will be available on scimma.org. Members will be subscribed to the forum mailing list, [openmma@lists.illinois.edu](mailto:openmma@lists.illinois.edu) where information and announcements relevant to MMA can be conveniently shared.
+Soon, enrollment in the OpenMMA Forum will be available on scimma.org. Members will be subscribed to the forum mailing list, [openmma@lists.scimma.org](mailto:openmma@lists.scimma.org) where information and announcements relevant to MMA can be conveniently shared.
 
 
 ## LIGO-Virgo-KAGRA documentation and resources
