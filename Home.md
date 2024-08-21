@@ -6,7 +6,7 @@ OpenMMA is a community forum to facilitate the exchange of information related t
 
 A scientific organizing committee will be assembled to lead and coordinate activities of the forum.  
 
-The scientific organizing committee will also schedule [teleconferences](#Telecons) and [in-person meetings](#townhall-meetings) to foster communication between physicists and astronomers interested in multi-messenger astrophysics. Topics to be covered will include updates on the latest scientific results, status reports from observatories and experiments, the infrastructure to connect these facilities, and any other topics of interest to the forum's members. The LIGO-Virgo-KAGRA Collaboration will use the OpenMMA forum to communicate and interact with the community starting in April 2024. 
+The scientific organizing committee will also schedule [teleconferences](#Telecons) and [in-person meetings](#townhall-meetings) to foster communication between physicists and astronomers interested in multi-messenger astrophysics. Topics to be covered will include updates on the latest scientific results, status reports from observatories and experiments, the infrastructure to connect these facilities, and any other topics of interest to the forum's members. The LIGO-Virgo-KAGRA Collaboration will use the OpenMMA forum to communicate and interact with the community starting in August 2024. 
 
 ## Get started
 
