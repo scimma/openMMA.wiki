@@ -10,7 +10,7 @@ The scientific organizing committee will also schedule [teleconferences](#Teleco
 
 ## Get started
 
-Join OpenMMA forum by following the subscribe link at www.scimma.org. The forum mailing list is  [openmma@lists.scimma.org](mailto:openmma@lists.scimma.org) where information and announcements relevant to MMA can be conveniently shared.
+Join OpenMMA forum by following the subscribe link at www.scimma.org. The forum mailing list is  [openmma@lists.scimma.org](mailto:openmma@lists.scimma.org) where information and announcements relevant to MMA can be conveniently shared. The SCiMMA [code of conduct](http://scimma.org/about/conduct) applies.
 
 
 ## LIGO-Virgo-KAGRA documentation and resources
