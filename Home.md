@@ -4,7 +4,7 @@ OpenMMA is a community forum to facilitate the exchange of information related t
 
 ## Scientific Organizing Committee
 
-A scientific organizing committee will be assembled to lead and coordinate activities of the forum.  
+A scientific organizing committee will be assembled to lead and coordinate activities of the forum. The SOC will consist of liaisons with major surveys and experiments involved in time-domain and multi-messenger astrophysics. If you are interested in joining the SOC, please let the SCIMMA PI, Gautham Narayan (gsn@illinois.edu) know. 
 
 The scientific organizing committee will also schedule [teleconferences](#Telecons) and [in-person meetings](#townhall-meetings) to foster communication between physicists and astronomers interested in multi-messenger astrophysics. Topics to be covered will include updates on the latest scientific results, status reports from observatories and experiments, the infrastructure to connect these facilities, and any other topics of interest to the forum's members. The LIGO-Virgo-KAGRA Collaboration will use the OpenMMA forum to communicate and interact with the community starting in August 2024. 
 
@@ -31,7 +31,7 @@ Join OpenMMA forum by following the subscribe link at www.scimma.org. The forum 
   * General purpose platform for multi-messenger transients; Web + Android + iOS + API; Smartphone notifications (incl. several GW streams).
 
 
-## Telecons
+## Previous Telecons
 * [ Telecon - Nov 2, 2023](https://wiki.gw-astronomy.org/OpenLVEM/Telecon20231102)
 * [ Telecon - Sep 21, 2023](https://wiki.gw-astronomy.org/OpenLVEM/Telecon20230921)
 * [ Telecon - July 6, 2023](https://wiki.gw-astronomy.org/OpenLVEM/Telecon20230706)
