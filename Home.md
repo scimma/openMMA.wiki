@@ -12,6 +12,9 @@ The scientific organizing committee will also schedule [teleconferences](#Teleco
 
 Join OpenMMA forum by following the subscribe link at www.scimma.org. The forum mailing list is  [openmma@lists.scimma.org](mailto:openmma@lists.scimma.org) where information and announcements relevant to MMA can be conveniently shared. The SCiMMA [code of conduct](http://scimma.org/about/conduct) applies.
 
+## Upcoming Telecons
+
+* [ Telecon - Aug 29, 2024](Telecon20240829)
 
 ## LIGO-Virgo-KAGRA documentation and resources
 * [Observing Run Plans](https://observing.docs.ligo.org/plan/)
