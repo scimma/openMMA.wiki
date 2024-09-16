@@ -14,7 +14,7 @@ Join OpenMMA forum by following the subscribe link at www.scimma.org. The forum 
 
 ## Upcoming Telecons
 
-* [ Telecon - Aug 29, 2024](Telecon20240829)[Recording](https://www.youtube.com/watch?v=zauOeHfC_gs)
+* [ Telecon - Aug 29, 2024:](Telecon20240829) [Recording](https://www.youtube.com/watch?v=zauOeHfC_gs)
 
 ## LIGO-Virgo-KAGRA documentation and resources
 * [Observing Run Plans](https://observing.docs.ligo.org/plan/)
