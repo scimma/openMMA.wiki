@@ -14,7 +14,7 @@ Join OpenMMA forum by following the subscribe link at www.scimma.org. The forum 
 
 ## Upcoming Telecons
 
-* [ Telecon - Aug 29, 2024](Telecon20240829)
+* [ Telecon - Aug 29, 2024](Telecon20240829)[Recording](https://www.youtube.com/watch?v=zauOeHfC_gs)
 
 ## LIGO-Virgo-KAGRA documentation and resources
 * [Observing Run Plans](https://observing.docs.ligo.org/plan/)
@@ -34,7 +34,10 @@ Join OpenMMA forum by following the subscribe link at www.scimma.org. The forum 
   * General purpose platform for multi-messenger transients; Web + Android + iOS + API; Smartphone notifications (incl. several GW streams).
 
 
-## Previous Telecons
+## Previous OpenMMA Telecons
+* [ Telecon - Aug 29, 2024](Telecon20240829)[Recording](https://www.youtube.com/watch?v=zauOeHfC_gs)
+----
+## Previous OpenLVEM Telecons
 * [ Telecon - Nov 2, 2023](https://wiki.gw-astronomy.org/OpenLVEM/Telecon20231102)
 * [ Telecon - Sep 21, 2023](https://wiki.gw-astronomy.org/OpenLVEM/Telecon20230921)
 * [ Telecon - July 6, 2023](https://wiki.gw-astronomy.org/OpenLVEM/Telecon20230706)
