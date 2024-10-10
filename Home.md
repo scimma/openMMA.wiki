@@ -39,8 +39,8 @@ Join OpenMMA forum by following the subscribe link at www.scimma.org. The forum 
 * [ Telecon - Aug 29, 2024:](Telecon20240829) [Recording](https://www.youtube.com/watch?v=zauOeHfC_gs)
 ----
 ## Previous OpenLVEM Telecons
-* [ Telecon - Nov 2, 2023](https://wiki.gw-astronomy.org/OpenLVEM/Telecon20231102)
-* [ Telecon - Sep 21, 2023](https://wiki.gw-astronomy.org/OpenLVEM/Telecon20230921)
+* [ Telecon - Nov 2, 2023](https://github.com/scimma/openMMA/wiki/Telecon20231102)
+* [ Telecon - Sep 21, 2023](https://github.com/scimma/openMMA/wiki/pages/Telecon20230921)
 * [ Telecon - July 6, 2023](https://wiki.gw-astronomy.org/OpenLVEM/Telecon20230706)
 * [ Telecon - June 8, 2023](https://wiki.gw-astronomy.org/OpenLVEM/Telecon20230608)
 * [ Telecon - May 25, 2023](https://wiki.gw-astronomy.org/OpenLVEM/Telecon20230525)
