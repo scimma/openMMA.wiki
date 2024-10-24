@@ -44,7 +44,7 @@ Join OpenMMA forum by following the subscribe link at www.scimma.org. The forum 
 * [ Telecon - July 6, 2023](https://github.com/scimma/openMMA/wiki/pages/Telecon20230706)
 * [ Telecon - June 8, 2023](https://github.com/scimma/openMMA/wiki/pages/Telecon20230608)
 * [ Telecon - May 25, 2023](https://github.com/scimma/openMMA/wiki/pages/Telecon20230525)
-* [ Telecon - May 18, 2023](https://github.com/scimma/openMMA/wiki/pages/Telecon20230518)
+* [ Telecon - May 18, 2023](Telecon20230518)
 * [ Telecon - May 11, 2023](https://github.com/scimma/openMMA/wiki/pages/Telecon20230511)
 * [ Telecon - Apr 27, 2023](https://github.com/scimma/openMMA/wiki/pages/Telecon20230427)
 * [ Telecon - Apr 13, 2023](https://github.com/scimma/openMMA/wiki/pages/Telecon20230413)
