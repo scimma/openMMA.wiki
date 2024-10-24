@@ -40,7 +40,7 @@ Join OpenMMA forum by following the subscribe link at www.scimma.org. The forum 
 ----
 ## Previous OpenLVEM Telecons
 * [ Telecon - Nov 2, 2023](https://github.com/scimma/openMMA/wiki/Telecon20231102)
-* [ Telecon - Sep 21, 2023](https://github.com/scimma/openMMA/wiki/pages/Telecon20230921)
+* [ Telecon - Sep 21, 2023](/pages/Telecon20230921)
 * [ Telecon - July 6, 2023](https://github.com/scimma/openMMA/wiki/pages/Telecon20230706)
 * [ Telecon - June 8, 2023](https://github.com/scimma/openMMA/wiki/pages/Telecon20230608)
 * [ Telecon - May 25, 2023](https://github.com/scimma/openMMA/wiki/pages/Telecon20230525)
