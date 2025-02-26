@@ -12,8 +12,10 @@ The scientific organizing committee will also schedule [teleconferences](#Teleco
 
 Join OpenMMA forum by following the subscribe link at www.scimma.org. The forum mailing list is  [openmma@lists.scimma.org](mailto:openmma@lists.scimma.org) where information and announcements relevant to MMA can be conveniently shared. The SCiMMA [code of conduct](http://scimma.org/about/conduct) applies.
 
+If you would like to request a slot to present at an upcoming OpenMMA Telecon, please submit [this form](https://forms.gle/H4RoyPtv3TRETscX7).
+
 ## Upcoming Telecons
-* [ Telecon - Feb 20, 2025:](Telecon20250220)
+* **To be announced**
 
 
 ## LIGO-Virgo-KAGRA documentation and resources
@@ -35,10 +37,11 @@ Join OpenMMA forum by following the subscribe link at www.scimma.org. The forum 
 
 
 ## Previous OpenMMA Telecons
-* [ Telecon - Aug 29, 2024:](Telecon20240829) [Recording](https://www.youtube.com/watch?v=zauOeHfC_gs)
+* [ Telecon - Feb 20, 2025:](Telecon20250220)
+* [ Telecon - Sep 26, 2024:](Telecon20240926)
+* [ Telecon - Aug 29, 2024:](Telecon20240829)
 ----
 ## Previous OpenLVEM Telecons
-* [ Telecon - Sep 26, 2024:](Telecon20240926)
 * [ Telecon - Nov 2, 2023](Telecon20231102)
 * [ Telecon - Sep 21, 2023](Telecon20230921)
 * [ Telecon - July 6, 2023](Telecon20230706)
