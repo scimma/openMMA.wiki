@@ -4,7 +4,7 @@ OpenMMA is a community forum to facilitate the exchange of information related t
 
 ## Scientific Organizing Committee
 
-A scientific organizing committee will be assembled to lead and coordinate activities of the forum. The SOC will consist of liaisons with major surveys and experiments involved in time-domain and multi-messenger astrophysics. If you are interested in joining the SOC, please let the SCIMMA PI, Gautham Narayan (gsn@illinois.edu) know. 
+A scientific organizing committee will be assembled to lead and coordinate activities of the forum. The SOC will consist of liaisons with major surveys and experiments involved in time-domain and multi-messenger astrophysics. If you are interested in joining the SOC, please let the SCIMMA PI, Gautham Narayan (gsn@illinois.edu) know.
 
 The scientific organizing committee will also schedule [teleconferences](#Telecons) and [in-person meetings](#townhall-meetings) to foster communication between physicists and astronomers interested in multi-messenger astrophysics. Topics to be covered will include updates on the latest scientific results, status reports from observatories and experiments, the infrastructure to connect these facilities, and any other topics of interest to the forum's members. The LIGO-Virgo-KAGRA Collaboration will use the OpenMMA forum to communicate and interact with the community starting in August 2024. 
 
@@ -12,7 +12,7 @@ The scientific organizing committee will also schedule [teleconferences](#Teleco
 
 Join OpenMMA forum by following the subscribe link at www.scimma.org. The forum mailing list is  [openmma@lists.scimma.org](mailto:openmma@lists.scimma.org) where information and announcements relevant to MMA can be conveniently shared. The SCiMMA [code of conduct](http://scimma.org/about/conduct) applies.
 
-If you would like to request a slot to present at an upcoming OpenMMA Telecon, please submit [this form](https://forms.gle/H4RoyPtv3TRETscX7).
+To request a slot to present at an upcoming OpenMMA Telecon, please submit [this form](https://forms.gle/H4RoyPtv3TRETscX7).
 
 ## Upcoming Telecons
 * **To be announced**
