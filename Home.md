@@ -15,7 +15,7 @@ Join OpenMMA forum by following the subscribe link at www.scimma.org. The forum 
 To request a slot to present at an upcoming OpenMMA Telecon, please submit [this form](https://forms.gle/H4RoyPtv3TRETscX7).
 
 ## Upcoming Telecons
-* **[ Telecon - Apr 10, 2025:](Telecon20250410)**
+* **To be announced.**
 
 
 ## LIGO-Virgo-KAGRA documentation and resources
@@ -37,6 +37,7 @@ To request a slot to present at an upcoming OpenMMA Telecon, please submit [this
 
 
 ## Previous OpenMMA Telecons
+* [ Telecon - Apr 10, 2025:](Telecon20250410)
 * [ Telecon - Feb 20, 2025:](Telecon20250220)
 * [ Telecon - Sep 26, 2024:](Telecon20240926)
 * [ Telecon - Aug 29, 2024:](Telecon20240829)
