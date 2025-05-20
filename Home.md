@@ -31,7 +31,7 @@ To request a slot to present at an upcoming OpenMMA Telecon, please submit [this
 
 ## Other resources
 * [Gravitational Wave Events](https://apps.apple.com/app/id1441897107) app:
-  * Receive public alerts on iPhones and iPads; database of GCN Notices and Circulars including skymaps; general public message board and links.
+  * Receive public alerts on iPhones, iMacs (with Apple silicon), and iPads; database of GCN Notices and Circulars including skymaps; general public message board and links.
 * [Astro Colibri](https://astro-colibri.science):
   * General purpose platform for multi-messenger transients; Web + Android + iOS + API; Smartphone notifications (incl. several GW streams).
 
